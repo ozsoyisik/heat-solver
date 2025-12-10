@@ -1,0 +1,10 @@
+alpha: 1.0          # thermal diffusivity
+L: 1.0              # rod length
+T_end: 0.1          # final time
+Nx: 51              # spatial points (including boundaries)
+Nt: 5000            # time steps
+output_interval: 500   # write every n‑th step
+initial_condition: "sin(pi*x/L)"   # symbolic expression, see solver.py
+boundary_left: 0.0
+boundary_right: 0.0
+output_file: "results.csv"
